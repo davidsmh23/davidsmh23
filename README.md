@@ -87,22 +87,13 @@ Compartes una canción desde YouTube Music y se descarga en tu servidor como M4A
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td colspan="2" valign="top">
 
 ### 🎵 RaspiMusic <sub>(en desarrollo · código privado)</sub>
 Reproductor de música web + Android sobre Jellyfin: modo vinilo, temporizador de apagado, widgets y Android Auto.
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
-
-</td>
-<td valign="top">
-
-### 🛡️ [Admin Panel para Android](https://github.com/davidsmh23/admin-panel-android)
-App que envuelve el panel con el que gestiono el homelab, con inicio de sesión por passkeys (Pocket ID).
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Release](https://img.shields.io/github/v/release/davidsmh23/admin-panel-android?style=flat-square&label=release)
 
 </td>
 </tr>
