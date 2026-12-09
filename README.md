@@ -17,8 +17,8 @@ Soy un apasionado desarrollador en crecimiento con interés en el desarrollo de 
 <a href="https://discord.com/users/548933565564452895" target="_blank">
   <img src="https://img.icons8.com/fluency/48/discord-logo.png" alt="Discord"/>
 </a>
-<a href="mailto:davidsmh23@gmail.com" target="_blank">
-  <img src="https://img.icons8.com/fluency/48/gmail.png" alt="Gmail"/>
+<a href="https://davidsmh.es/contact" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/new-post.png" alt="Correo"/>
 </a>
 
 ## 🔧 Tecnologías que manejo
@@ -63,7 +63,7 @@ Me esfuerzo por mejorar mis habilidades y aprender nuevas tecnologías. Actualme
 Estoy continuamente buscando formas de mejorar y aprender nuevas tecnologías. Estoy abierto a colaboraciones y a participar en proyectos interesantes.
 
 ## 📬 Contacto
-- 📧 Mi correo: [davidsmh23@gmail.com](mailto:davidsmh23@gmail.com)
+- 📧 Contacto: contacto [arroba] davidsmh.es · [formulario en davidsmh.es](https://davidsmh.es/contact)
 - 🌐 Mi GitHub pages: [https://davidsmh23.github.io/pages/aboutMe.html](https://davidsmh23.github.io/pages/aboutMe.html)
 - Mi sitio web (self-hosting no siempre está activo)
 [davidsmh.es](https://davidsmh.es)
