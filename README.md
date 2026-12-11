@@ -26,7 +26,7 @@ Soy desarrollador y me gusta construir cosas que se usan a diario. Empecé con *
 
 Mi laboratorio es un **homelab self-hosted**: una Raspberry Pi que sirve mi web, mi música, mis películas y las herramientas que me voy programando. Las imágenes y las APK se compilan en **GitHub Actions** y se despliegan solas.
 
-- 🔭 Ahora mismo: **RaspiMusic**, un reproductor de música web + Android sobre Jellyfin.
+- 🔭 Ahora mismo: **RaspiApps**, mi suite de apps Android para Jellyfin: **RaspiMusic** (música) y **RaspiMovie** (películas y series).
 - 🌱 Aprendiendo: arquitectura de apps Android, edge computing con Cloudflare Workers e IA local.
 - 💬 Pregúntame por: Spring Boot, Docker, self-hosting y automatizar todo lo automatizable.
 
@@ -89,8 +89,8 @@ Compartes una canción desde YouTube Music y se descarga en tu servidor como M4A
 <tr>
 <td colspan="2" valign="top">
 
-### 🎵 RaspiMusic <sub>(en desarrollo · código privado)</sub>
-Reproductor de música web + Android sobre Jellyfin: modo vinilo, temporizador de apagado, widgets y Android Auto.
+### 🎵🎬 RaspiApps <sub>(en desarrollo · código privado)</sub>
+Mi suite de apps Android para Jellyfin, con el mismo diseño: **RaspiMusic**, reproductor de música con letras sincronizadas, widgets y Android Auto, y **RaspiMovie**, cliente de películas y series con ruleta, bloqueo de pantalla y zoom con pellizco. Compiladas en GitHub Actions.
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
